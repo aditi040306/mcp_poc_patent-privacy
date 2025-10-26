@@ -1,0 +1,5 @@
+fastmcp
+aiohttp
+beautifulsoup4
+nltk
+lxml

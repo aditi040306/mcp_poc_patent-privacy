@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual envs
+.venv/
+env/
+venv/
+
+# Editors / OS
+.DS_Store
+.vscode/
+
+# Caches
+.nltk_data/
+.cache/
+
+# Local app configs
+claude_desktop_config.json
